@@ -165,6 +165,9 @@ For security mechanisms, EcoSec assesses key aspects such as adoption, maintenan
 
     <ObjectProperty rdf:about="https://gsya.esi.uclm.es/ecosec/isLessSustainableThan">
         <inverseOf rdf:resource="https://gsya.esi.uclm.es/ecosec/isMoreSustainableThan"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:domain rdf:resource="https://gsya.esi.uclm.es/ecosec/SustainabilityLabel"/>
         <rdfs:range rdf:resource="https://gsya.esi.uclm.es/ecosec/SustainabilityLabel"/>
         <rdfs:comment>Indicates that one sustainability label denotes a lower level of sustainability compared to another. This hierarchical relationship helps in understanding and comparing the sustainability performance across different labels.</rdfs:comment>
@@ -175,6 +178,9 @@ For security mechanisms, EcoSec assesses key aspects such as adoption, maintenan
     <!-- https://gsya.esi.uclm.es/ecosec/isMoreSustainableThan -->
 
     <ObjectProperty rdf:about="https://gsya.esi.uclm.es/ecosec/isMoreSustainableThan">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:domain rdf:resource="https://gsya.esi.uclm.es/ecosec/SustainabilityLabel"/>
         <rdfs:range rdf:resource="https://gsya.esi.uclm.es/ecosec/SustainabilityLabel"/>
         <rdfs:comment>Indicates that one sustainability label represents a higher level of sustainability compared to another. It establishes a hierarchy among labels, facilitating comparison and decision-making based on sustainability criteria.</rdfs:comment>

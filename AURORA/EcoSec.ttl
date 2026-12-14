@@ -109,13 +109,19 @@ ecosec:hasUsageSustainabilityLabel rdf:type owl:ObjectProperty ;
 ###  https://gsya.esi.uclm.es/ecosec/isLessSustainableThan
 ecosec1:isLessSustainableThan rdf:type owl:ObjectProperty ;
                               owl:inverseOf ecosec1:isMoreSustainableThan ;
+                              rdf:type owl:AsymmetricProperty ,
+                                       owl:TransitiveProperty ,
+                                       owl:IrreflexiveProperty ;
                               rdfs:domain ecosec1:SustainabilityLabel ;
                               rdfs:range ecosec1:SustainabilityLabel ;
                               rdfs:comment "Indicates that one sustainability label denotes a lower level of sustainability compared to another. This hierarchical relationship helps in understanding and comparing the sustainability performance across different labels." .
 
 
 ###  https://gsya.esi.uclm.es/ecosec/isMoreSustainableThan
-ecosec1:isMoreSustainableThan rdf:type owl:ObjectProperty ;
+ecosec1:isMoreSustainableThan rdf:type owl:ObjectProperty ,
+                                       owl:AsymmetricProperty ,
+                                       owl:TransitiveProperty ,
+                                       owl:IrreflexiveProperty ;
                               rdfs:domain ecosec1:SustainabilityLabel ;
                               rdfs:range ecosec1:SustainabilityLabel ;
                               rdfs:comment "Indicates that one sustainability label represents a higher level of sustainability compared to another. It establishes a hierarchy among labels, facilitating comparison and decision-making based on sustainability criteria." .
